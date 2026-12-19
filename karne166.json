@@ -1,0 +1,998 @@
+[
+ {
+  "sira": 1,
+  "ayakkabi": "Nike Alphafly 3",
+  "karne": 90,
+  "runrepeat": 93
+ },
+ {
+  "sira": 2,
+  "ayakkabi": "ASICS Novablast 5",
+  "karne": 89,
+  "runrepeat": 93
+ },
+ {
+  "sira": 3,
+  "ayakkabi": "Saucony Tempus 2",
+  "karne": 86,
+  "runrepeat": 93
+ },
+ {
+  "sira": 4,
+  "ayakkabi": "New Balance FuelCell Rebel v5",
+  "karne": 81,
+  "runrepeat": 86
+ },
+ {
+  "sira": 5,
+  "ayakkabi": "ASICS Superblast 2",
+  "karne": 77,
+  "runrepeat": 91
+ },
+ {
+  "sira": 6,
+  "ayakkabi": "ASICS Metaspeed Edge Tokyo",
+  "karne": 76,
+  "runrepeat": 92
+ },
+ {
+  "sira": 7,
+  "ayakkabi": "New Balance FuelCell SuperComp Trainer v3",
+  "karne": 76,
+  "runrepeat": 89
+ },
+ {
+  "sira": 8,
+  "ayakkabi": "PUMA Fast-R Nitro Elite 3",
+  "karne": 75,
+  "runrepeat": 92
+ },
+ {
+  "sira": 9,
+  "ayakkabi": "ASICS Metaspeed Ray",
+  "karne": 75,
+  "runrepeat": 90
+ },
+ {
+  "sira": 10,
+  "ayakkabi": "ASICS Megablast",
+  "karne": 74,
+  "runrepeat": 95
+ },
+ {
+  "sira": 11,
+  "ayakkabi": "ASICS Novablast 6",
+  "karne": 74,
+  "runrepeat": 93
+ },
+ {
+  "sira": 12,
+  "ayakkabi": "adidas Adizero Adios Pro 5",
+  "karne": 74,
+  "runrepeat": 91
+ },
+ {
+  "sira": 13,
+  "ayakkabi": "ASICS Metaspeed Sky Paris",
+  "karne": 74,
+  "runrepeat": 88
+ },
+ {
+  "sira": 14,
+  "ayakkabi": "New Balance Fresh Foam X More v6",
+  "karne": 74,
+  "runrepeat": 86
+ },
+ {
+  "sira": 15,
+  "ayakkabi": "ASICS GT 2000 13",
+  "karne": 73,
+  "runrepeat": 87
+ },
+ {
+  "sira": 16,
+  "ayakkabi": "Altra Experience Flow 2",
+  "karne": 73,
+  "runrepeat": 87
+ },
+ {
+  "sira": 17,
+  "ayakkabi": "adidas Adizero EVO SL",
+  "karne": 72,
+  "runrepeat": 94
+ },
+ {
+  "sira": 18,
+  "ayakkabi": "Skechers Aero Razor",
+  "karne": 72,
+  "runrepeat": 88
+ },
+ {
+  "sira": 19,
+  "ayakkabi": "Saucony Tempus",
+  "karne": 71,
+  "runrepeat": 89
+ },
+ {
+  "sira": 20,
+  "ayakkabi": "adidas Adizero Adios Pro 4",
+  "karne": 70,
+  "runrepeat": 93
+ },
+ {
+  "sira": 21,
+  "ayakkabi": "On Cloudmonster 3 Hyper",
+  "karne": 70,
+  "runrepeat": 90
+ },
+ {
+  "sira": 22,
+  "ayakkabi": "PUMA Deviate Nitro 3",
+  "karne": 70,
+  "runrepeat": 85
+ },
+ {
+  "sira": 23,
+  "ayakkabi": "Saucony Endorphin Elite 3",
+  "karne": 69,
+  "runrepeat": 92
+ },
+ {
+  "sira": 24,
+  "ayakkabi": "Saucony Ride 17",
+  "karne": 69,
+  "runrepeat": 88
+ },
+ {
+  "sira": 25,
+  "ayakkabi": "Brooks Glycerin 22",
+  "karne": 69,
+  "runrepeat": 84
+ },
+ {
+  "sira": 26,
+  "ayakkabi": "New Balance SuperComp Rebel",
+  "karne": 68,
+  "runrepeat": 94
+ },
+ {
+  "sira": 27,
+  "ayakkabi": "Saucony Endorphin Elite 2",
+  "karne": 68,
+  "runrepeat": 91
+ },
+ {
+  "sira": 28,
+  "ayakkabi": "ASICS Gel Kayano 31",
+  "karne": 68,
+  "runrepeat": 86
+ },
+ {
+  "sira": 29,
+  "ayakkabi": "PUMA Deviate Pure Nitro",
+  "karne": 67,
+  "runrepeat": 93
+ },
+ {
+  "sira": 30,
+  "ayakkabi": "PUMA Velocity Nitro 4",
+  "karne": 67,
+  "runrepeat": 93
+ },
+ {
+  "sira": 31,
+  "ayakkabi": "Saucony Triumph 24",
+  "karne": 67,
+  "runrepeat": 92
+ },
+ {
+  "sira": 32,
+  "ayakkabi": "PUMA Deviate Nitro Elite 4",
+  "karne": 67,
+  "runrepeat": 89
+ },
+ {
+  "sira": 33,
+  "ayakkabi": "Saucony Triumph 23",
+  "karne": 67,
+  "runrepeat": 88
+ },
+ {
+  "sira": 34,
+  "ayakkabi": "ASICS GT 2000 14",
+  "karne": 67,
+  "runrepeat": 87
+ },
+ {
+  "sira": 35,
+  "ayakkabi": "ASICS Magic Speed 4",
+  "karne": 67,
+  "runrepeat": 84
+ },
+ {
+  "sira": 36,
+  "ayakkabi": "ASICS Superblast 3",
+  "karne": 66,
+  "runrepeat": 94
+ },
+ {
+  "sira": 37,
+  "ayakkabi": "ASICS Metaspeed Sky Tokyo",
+  "karne": 66,
+  "runrepeat": 92
+ },
+ {
+  "sira": 38,
+  "ayakkabi": "ASICS Superblast",
+  "karne": 66,
+  "runrepeat": 89
+ },
+ {
+  "sira": 39,
+  "ayakkabi": "Nike Zoom Fly 6",
+  "karne": 66,
+  "runrepeat": 88
+ },
+ {
+  "sira": 40,
+  "ayakkabi": "New Balance SuperComp Elite v6",
+  "karne": 66,
+  "runrepeat": 87
+ },
+ {
+  "sira": 41,
+  "ayakkabi": "adidas Adizero EVO SL ATR",
+  "karne": 66,
+  "runrepeat": 87
+ },
+ {
+  "sira": 42,
+  "ayakkabi": "HOKA Clifton PRO",
+  "karne": 66,
+  "runrepeat": 86
+ },
+ {
+  "sira": 43,
+  "ayakkabi": "Nike Streakfly 2",
+  "karne": 65,
+  "runrepeat": 88
+ },
+ {
+  "sira": 44,
+  "ayakkabi": "PUMA Magnify Nitro 3",
+  "karne": 64,
+  "runrepeat": 91
+ },
+ {
+  "sira": 45,
+  "ayakkabi": "Saucony Hurricane 26",
+  "karne": 64,
+  "runrepeat": 91
+ },
+ {
+  "sira": 46,
+  "ayakkabi": "On Cloudboom Strike",
+  "karne": 64,
+  "runrepeat": 90
+ },
+ {
+  "sira": 47,
+  "ayakkabi": "New Balance FuelCell Rebel v4",
+  "karne": 64,
+  "runrepeat": 84
+ },
+ {
+  "sira": 48,
+  "ayakkabi": "Nike Vomero Plus",
+  "karne": 63,
+  "runrepeat": 91
+ },
+ {
+  "sira": 49,
+  "ayakkabi": "Saucony Endorphin Pro 4",
+  "karne": 63,
+  "runrepeat": 90
+ },
+ {
+  "sira": 50,
+  "ayakkabi": "HOKA Skyflow",
+  "karne": 63,
+  "runrepeat": 83
+ },
+ {
+  "sira": 51,
+  "ayakkabi": "ASICS GT 2000 15",
+  "karne": 62,
+  "runrepeat": 91
+ },
+ {
+  "sira": 52,
+  "ayakkabi": "Saucony Endorphin Azura",
+  "karne": 62,
+  "runrepeat": 91
+ },
+ {
+  "sira": 53,
+  "ayakkabi": "Saucony Endorphin Speed 3",
+  "karne": 62,
+  "runrepeat": 86
+ },
+ {
+  "sira": 54,
+  "ayakkabi": "Saucony Endorphin Elite",
+  "karne": 62,
+  "runrepeat": 85
+ },
+ {
+  "sira": 55,
+  "ayakkabi": "New Balance Fresh Foam X 1080 v13",
+  "karne": 60,
+  "runrepeat": 82
+ },
+ {
+  "sira": 56,
+  "ayakkabi": "Nike Vaporfly 4",
+  "karne": 59,
+  "runrepeat": 93
+ },
+ {
+  "sira": 57,
+  "ayakkabi": "Brooks Glycerin 20",
+  "karne": 59,
+  "runrepeat": 84
+ },
+ {
+  "sira": 58,
+  "ayakkabi": "Mizuno Neo Vista 3",
+  "karne": 59,
+  "runrepeat": 83
+ },
+ {
+  "sira": 59,
+  "ayakkabi": "Nike Vaporfly 3",
+  "karne": 58,
+  "runrepeat": 91
+ },
+ {
+  "sira": 60,
+  "ayakkabi": "Salomon Aero Glide 3",
+  "karne": 58,
+  "runrepeat": 86
+ },
+ {
+  "sira": 61,
+  "ayakkabi": "New Balance Fresh Foam X Vongo v6",
+  "karne": 58,
+  "runrepeat": 84
+ },
+ {
+  "sira": 62,
+  "ayakkabi": "Mizuno Neo Zen",
+  "karne": 57,
+  "runrepeat": 92
+ },
+ {
+  "sira": 63,
+  "ayakkabi": "HOKA Clifton 9",
+  "karne": 57,
+  "runrepeat": 87
+ },
+ {
+  "sira": 64,
+  "ayakkabi": "New Balance Fresh Foam X More v5",
+  "karne": 57,
+  "runrepeat": 85
+ },
+ {
+  "sira": 65,
+  "ayakkabi": "New Balance Fresh Foam X 1080 v14",
+  "karne": 57,
+  "runrepeat": 83
+ },
+ {
+  "sira": 66,
+  "ayakkabi": "New Balance FuelCell SuperComp Elite v4",
+  "karne": 57,
+  "runrepeat": 83
+ },
+ {
+  "sira": 67,
+  "ayakkabi": "ASICS Novablast 3",
+  "karne": 56,
+  "runrepeat": 87
+ },
+ {
+  "sira": 68,
+  "ayakkabi": "ASICS Novablast 4",
+  "karne": 56,
+  "runrepeat": 86
+ },
+ {
+  "sira": 69,
+  "ayakkabi": "adidas Adizero Takumi Sen 11",
+  "karne": 56,
+  "runrepeat": 86
+ },
+ {
+  "sira": 70,
+  "ayakkabi": "Saucony Endorphin Speed 5",
+  "karne": 55,
+  "runrepeat": 94
+ },
+ {
+  "sira": 71,
+  "ayakkabi": "New Balance 1080 v15",
+  "karne": 55,
+  "runrepeat": 91
+ },
+ {
+  "sira": 72,
+  "ayakkabi": "ASICS Gel Kayano 32",
+  "karne": 55,
+  "runrepeat": 86
+ },
+ {
+  "sira": 73,
+  "ayakkabi": "ASICS Metaspeed Sky+",
+  "karne": 55,
+  "runrepeat": 85
+ },
+ {
+  "sira": 74,
+  "ayakkabi": "Saucony Guide 17",
+  "karne": 55,
+  "runrepeat": 84
+ },
+ {
+  "sira": 75,
+  "ayakkabi": "Salomon Aero Glide 4",
+  "karne": 54,
+  "runrepeat": 92
+ },
+ {
+  "sira": 76,
+  "ayakkabi": "Topo Specter 2",
+  "karne": 54,
+  "runrepeat": 87
+ },
+ {
+  "sira": 77,
+  "ayakkabi": "ASICS Noosa Tri 16",
+  "karne": 54,
+  "runrepeat": 85
+ },
+ {
+  "sira": 78,
+  "ayakkabi": "adidas Adizero Adios 9",
+  "karne": 54,
+  "runrepeat": 85
+ },
+ {
+  "sira": 79,
+  "ayakkabi": "adidas Adizero SL2",
+  "karne": 54,
+  "runrepeat": 85
+ },
+ {
+  "sira": 80,
+  "ayakkabi": "ASICS Gel Nimbus 26",
+  "karne": 54,
+  "runrepeat": 81
+ },
+ {
+  "sira": 81,
+  "ayakkabi": "Saucony Hurricane 25",
+  "karne": 53,
+  "runrepeat": 90
+ },
+ {
+  "sira": 82,
+  "ayakkabi": "adidas Supernova Prima 3",
+  "karne": 53,
+  "runrepeat": 89
+ },
+ {
+  "sira": 83,
+  "ayakkabi": "ASICS Sonicblast 2",
+  "karne": 53,
+  "runrepeat": 85
+ },
+ {
+  "sira": 84,
+  "ayakkabi": "PUMA Deviate Nitro 4",
+  "karne": 52,
+  "runrepeat": 85
+ },
+ {
+  "sira": 85,
+  "ayakkabi": "Brooks Adrenaline GTS 23",
+  "karne": 52,
+  "runrepeat": 81
+ },
+ {
+  "sira": 86,
+  "ayakkabi": "adidas Adizero Boston 13",
+  "karne": 51,
+  "runrepeat": 88
+ },
+ {
+  "sira": 87,
+  "ayakkabi": "HOKA Skyward X 2",
+  "karne": 51,
+  "runrepeat": 87
+ },
+ {
+  "sira": 88,
+  "ayakkabi": "On Cloudmonster",
+  "karne": 51,
+  "runrepeat": 84
+ },
+ {
+  "sira": 89,
+  "ayakkabi": "adidas Adizero Prime X3 STRUNG",
+  "karne": 50,
+  "runrepeat": 87
+ },
+ {
+  "sira": 90,
+  "ayakkabi": "Brooks Adrenaline GTS 24",
+  "karne": 50,
+  "runrepeat": 85
+ },
+ {
+  "sira": 91,
+  "ayakkabi": "Brooks Glycerin 21",
+  "karne": 50,
+  "runrepeat": 83
+ },
+ {
+  "sira": 92,
+  "ayakkabi": "Brooks Hyperion Max",
+  "karne": 50,
+  "runrepeat": 81
+ },
+ {
+  "sira": 93,
+  "ayakkabi": "Saucony Endorphin Pro 5",
+  "karne": 49,
+  "runrepeat": 91
+ },
+ {
+  "sira": 94,
+  "ayakkabi": "HOKA Rocket X 3",
+  "karne": 49,
+  "runrepeat": 88
+ },
+ {
+  "sira": 95,
+  "ayakkabi": "adidas Supernova Rise 3",
+  "karne": 49,
+  "runrepeat": 87
+ },
+ {
+  "sira": 96,
+  "ayakkabi": "Brooks Hyperion Elite 6",
+  "karne": 49,
+  "runrepeat": 86
+ },
+ {
+  "sira": 97,
+  "ayakkabi": "Saucony Paramount Max",
+  "karne": 48,
+  "runrepeat": 90
+ },
+ {
+  "sira": 98,
+  "ayakkabi": "Saucony Ride 18",
+  "karne": 48,
+  "runrepeat": 86
+ },
+ {
+  "sira": 99,
+  "ayakkabi": "adidas Adizero Boston 12",
+  "karne": 48,
+  "runrepeat": 86
+ },
+ {
+  "sira": 100,
+  "ayakkabi": "adidas Supernova Rise 2",
+  "karne": 48,
+  "runrepeat": 86
+ },
+ {
+  "sira": 101,
+  "ayakkabi": "HOKA Mach 7",
+  "karne": 47,
+  "runrepeat": 90
+ },
+ {
+  "sira": 102,
+  "ayakkabi": "Saucony Endorphin Speed 4",
+  "karne": 47,
+  "runrepeat": 89
+ },
+ {
+  "sira": 103,
+  "ayakkabi": "HOKA Mach 6",
+  "karne": 47,
+  "runrepeat": 87
+ },
+ {
+  "sira": 104,
+  "ayakkabi": "HOKA Mach X 3",
+  "karne": 47,
+  "runrepeat": 83
+ },
+ {
+  "sira": 105,
+  "ayakkabi": "Mizuno Neo Vista 2",
+  "karne": 47,
+  "runrepeat": 82
+ },
+ {
+  "sira": 106,
+  "ayakkabi": "HOKA Skyward X",
+  "karne": 46,
+  "runrepeat": 86
+ },
+ {
+  "sira": 107,
+  "ayakkabi": "Nike Vomero Premium",
+  "karne": 46,
+  "runrepeat": 86
+ },
+ {
+  "sira": 108,
+  "ayakkabi": "Nike Vomero 18",
+  "karne": 45,
+  "runrepeat": 90
+ },
+ {
+  "sira": 109,
+  "ayakkabi": "Mizuno Wave Rider 29",
+  "karne": 45,
+  "runrepeat": 85
+ },
+ {
+  "sira": 110,
+  "ayakkabi": "New Balance Fresh Foam X 860 v14",
+  "karne": 45,
+  "runrepeat": 85
+ },
+ {
+  "sira": 111,
+  "ayakkabi": "Brooks Ghost 16",
+  "karne": 43,
+  "runrepeat": 85
+ },
+ {
+  "sira": 112,
+  "ayakkabi": "Brooks Glycerin Max",
+  "karne": 43,
+  "runrepeat": 84
+ },
+ {
+  "sira": 113,
+  "ayakkabi": "Saucony Hurricane 24",
+  "karne": 42,
+  "runrepeat": 88
+ },
+ {
+  "sira": 114,
+  "ayakkabi": "ASICS Gel Nimbus 28",
+  "karne": 42,
+  "runrepeat": 86
+ },
+ {
+  "sira": 115,
+  "ayakkabi": "Brooks Ghost 18",
+  "karne": 42,
+  "runrepeat": 86
+ },
+ {
+  "sira": 116,
+  "ayakkabi": "Brooks Ghost Amp",
+  "karne": 42,
+  "runrepeat": 86
+ },
+ {
+  "sira": 117,
+  "ayakkabi": "HOKA Bondi 9",
+  "karne": 42,
+  "runrepeat": 86
+ },
+ {
+  "sira": 118,
+  "ayakkabi": "New Balance Ellipse",
+  "karne": 42,
+  "runrepeat": 85
+ },
+ {
+  "sira": 119,
+  "ayakkabi": "HOKA Cielo X1",
+  "karne": 42,
+  "runrepeat": 83
+ },
+ {
+  "sira": 120,
+  "ayakkabi": "Saucony Ride 19",
+  "karne": 41,
+  "runrepeat": 88
+ },
+ {
+  "sira": 121,
+  "ayakkabi": "Brooks Hyperion Elite 5",
+  "karne": 41,
+  "runrepeat": 87
+ },
+ {
+  "sira": 122,
+  "ayakkabi": "ASICS Gel Nimbus 27",
+  "karne": 41,
+  "runrepeat": 85
+ },
+ {
+  "sira": 123,
+  "ayakkabi": "Brooks Glycerin Max 2",
+  "karne": 40,
+  "runrepeat": 85
+ },
+ {
+  "sira": 124,
+  "ayakkabi": "On Cloudmonster 2",
+  "karne": 39,
+  "runrepeat": 85
+ },
+ {
+  "sira": 125,
+  "ayakkabi": "PUMA Velocity Nitro 3",
+  "karne": 39,
+  "runrepeat": 85
+ },
+ {
+  "sira": 126,
+  "ayakkabi": "adidas Supernova Rise",
+  "karne": 39,
+  "runrepeat": 85
+ },
+ {
+  "sira": 127,
+  "ayakkabi": "Brooks Ghost Max 2",
+  "karne": 39,
+  "runrepeat": 83
+ },
+ {
+  "sira": 128,
+  "ayakkabi": "Brooks Ghost Max 3",
+  "karne": 38,
+  "runrepeat": 83
+ },
+ {
+  "sira": 129,
+  "ayakkabi": "Nike Pegasus Plus 2",
+  "karne": 37,
+  "runrepeat": 85
+ },
+ {
+  "sira": 130,
+  "ayakkabi": "ASICS Gel Kayano 30",
+  "karne": 37,
+  "runrepeat": 82
+ },
+ {
+  "sira": 131,
+  "ayakkabi": "adidas Adizero Prime X 2 Strung",
+  "karne": 37,
+  "runrepeat": 82
+ },
+ {
+  "sira": 132,
+  "ayakkabi": "Brooks Ghost 17",
+  "karne": 36,
+  "runrepeat": 83
+ },
+ {
+  "sira": 133,
+  "ayakkabi": "Brooks Adrenaline GTS 25",
+  "karne": 35,
+  "runrepeat": 86
+ },
+ {
+  "sira": 134,
+  "ayakkabi": "HOKA Clifton 11",
+  "karne": 35,
+  "runrepeat": 85
+ },
+ {
+  "sira": 135,
+  "ayakkabi": "ASICS Gel Nimbus 25",
+  "karne": 35,
+  "runrepeat": 81
+ },
+ {
+  "sira": 136,
+  "ayakkabi": "Altra Torin 7",
+  "karne": 34,
+  "runrepeat": 83
+ },
+ {
+  "sira": 137,
+  "ayakkabi": "ASICS Gel Cumulus 28",
+  "karne": 33,
+  "runrepeat": 86
+ },
+ {
+  "sira": 138,
+  "ayakkabi": "Nike Structure 26",
+  "karne": 33,
+  "runrepeat": 85
+ },
+ {
+  "sira": 139,
+  "ayakkabi": "On Cloudsurfer Next",
+  "karne": 33,
+  "runrepeat": 82
+ },
+ {
+  "sira": 140,
+  "ayakkabi": "Brooks Hyperion Max 3",
+  "karne": 32,
+  "runrepeat": 85
+ },
+ {
+  "sira": 141,
+  "ayakkabi": "Nike Pegasus 42",
+  "karne": 32,
+  "runrepeat": 80
+ },
+ {
+  "sira": 142,
+  "ayakkabi": "HOKA Clifton 10",
+  "karne": 30,
+  "runrepeat": 86
+ },
+ {
+  "sira": 143,
+  "ayakkabi": "adidas Ultraboost 5X",
+  "karne": 30,
+  "runrepeat": 85
+ },
+ {
+  "sira": 144,
+  "ayakkabi": "Skechers Aero Burst",
+  "karne": 30,
+  "runrepeat": 83
+ },
+ {
+  "sira": 145,
+  "ayakkabi": "Nike Structure Plus",
+  "karne": 29,
+  "runrepeat": 87
+ },
+ {
+  "sira": 146,
+  "ayakkabi": "Mizuno Wave Sky 9",
+  "karne": 29,
+  "runrepeat": 86
+ },
+ {
+  "sira": 147,
+  "ayakkabi": "PUMA MagMax Nitro 2",
+  "karne": 28,
+  "runrepeat": 83
+ },
+ {
+  "sira": 148,
+  "ayakkabi": "On Cloudboom Max",
+  "karne": 27,
+  "runrepeat": 86
+ },
+ {
+  "sira": 149,
+  "ayakkabi": "Nike Pegasus 41",
+  "karne": 27,
+  "runrepeat": 85
+ },
+ {
+  "sira": 150,
+  "ayakkabi": "Topo Phantom 4",
+  "karne": 27,
+  "runrepeat": 85
+ },
+ {
+  "sira": 151,
+  "ayakkabi": "Nike Vomero 17",
+  "karne": 27,
+  "runrepeat": 81
+ },
+ {
+  "sira": 152,
+  "ayakkabi": "Mizuno Wave Rebellion Pro 3",
+  "karne": 26,
+  "runrepeat": 84
+ },
+ {
+  "sira": 153,
+  "ayakkabi": "New Balance Fresh Foam X 880 v14",
+  "karne": 26,
+  "runrepeat": 81
+ },
+ {
+  "sira": 154,
+  "ayakkabi": "Brooks Hyperion Max 4",
+  "karne": 25,
+  "runrepeat": 86
+ },
+ {
+  "sira": 155,
+  "ayakkabi": "Altra Escalante 5",
+  "karne": 24,
+  "runrepeat": 85
+ },
+ {
+  "sira": 156,
+  "ayakkabi": "Mizuno Neo Vista",
+  "karne": 22,
+  "runrepeat": 82
+ },
+ {
+  "sira": 157,
+  "ayakkabi": "ASICS Gel Kayano 33",
+  "karne": 21,
+  "runrepeat": 86
+ },
+ {
+  "sira": 158,
+  "ayakkabi": "Brooks Glycerin 23",
+  "karne": 21,
+  "runrepeat": 85
+ },
+ {
+  "sira": 159,
+  "ayakkabi": "ASICS Gel Cumulus 27",
+  "karne": 19,
+  "runrepeat": 84
+ },
+ {
+  "sira": 160,
+  "ayakkabi": "HOKA Bondi 8",
+  "karne": 19,
+  "runrepeat": 82
+ },
+ {
+  "sira": 161,
+  "ayakkabi": "Nike Pegasus 40",
+  "karne": 19,
+  "runrepeat": 82
+ },
+ {
+  "sira": 162,
+  "ayakkabi": "Brooks Ghost 15",
+  "karne": 19,
+  "runrepeat": 81
+ },
+ {
+  "sira": 163,
+  "ayakkabi": "Nike Structure 25",
+  "karne": 17,
+  "runrepeat": 82
+ },
+ {
+  "sira": 164,
+  "ayakkabi": "New Balance Fresh Foam X More v4",
+  "karne": 16,
+  "runrepeat": 80
+ },
+ {
+  "sira": 165,
+  "ayakkabi": "ASICS Sonicblast",
+  "karne": 15,
+  "runrepeat": 83
+ },
+ {
+  "sira": 166,
+  "ayakkabi": "Nike Pegasus Premium",
+  "karne": 14,
+  "runrepeat": 83
+ }
+]
